@@ -42,4 +42,4 @@ Analysis notebook:
 mulugeta_sales_analysis.ipynb
 
 ## Video Presentation
-Presentation link will be added here
+Presentation link will be added here: https://www.loom.com/share/c01795084d7240708f79cd8a4dbb58b9
